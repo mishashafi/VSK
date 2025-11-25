@@ -6,14 +6,15 @@ import { ReviewInfiniteCards } from "@/components/ui/review-infinite-cards";
 export function Review() {
   return (
     <div className="h-[50rem] rounded-md flex flex-col antialiased items-center justify-center relative  w-screen">
-      <h3 className="text-[#fff6e8] font-bold text-7xl tracking-tighter uppercase relative">
+      <h3 className="text-[#fff6e8] font-bold text-3xl md:text-4xl lg:text-5xl xl:text-7xl tracking-tighter uppercase relative p-10">
         kind words, big ego boost
-        <div className="p-2 px-3 bg-[#007656] absolute top-0 rounded-e-full transform -translate-x-7 -translate-y-15 -rotate-[15deg]">
+        <div className="p-2 px-3 bg-[#007656] absolute top-17 sm:top-16 md:top-13 lg:top-10 rounded-e-full transform -translate-x-7 -translate-y-15 -rotate-[15deg]">
           <svg
             xmlns="http://www.w3.org/2000/svg"
             width="60"
             height="60"
             viewBox="0 0 24 24"
+            className="xl:w-[60px] xl:h-[60px] lg:w-[50px] lg:h-[50px] md:w-[40px] md:h-[40px] sm:w-30px] sm:h-[30px] w-[24px] h-[24px]"
           >
             <path
               fill="#ffccde"

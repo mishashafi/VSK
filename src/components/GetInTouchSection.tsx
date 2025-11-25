@@ -4,17 +4,17 @@ import React from "react";
 export default function GetInTouchSection() {
   return (
     <div className="text-white overflow-x-hidden w-[59vw] m-auto text-center py-30">
-      <h3 className="font-bold text-6xl tracking-tighter uppercase text-[#ffccde] pt-10 ">
+      <h3 className="font-bold text-3xl md:text-4xl lg:text-6xl tracking-tighter uppercase text-[#ffccde] pt-10 ">
         let's make something great!
       </h3>
-      <h2 className="group font-bold text-5xl tracking-tighter uppercase text-[#f54e26] hover:text-[#fabf29] py-2 relative cursor-pointer ">
+      <h2 className="group font-bold text-3xl md:text-4xl lg:text-5xl tracking-tighter uppercase text-[#f54e26] hover:text-[#fabf29] py-2 relative cursor-pointer ">
         get in touch
         <svg
           xmlns="http://www.w3.org/2000/svg"
           width={26}
           height={26}
           viewBox="0 0 448 512"
-          className="transform rotate-[45deg] absolute top-3 left-153 group-hover:hidden"
+          className="transform rotate-[45deg] absolute top-3 left-55 sm:left-72 md:left-86 lg:left-114 xl:left-153 w-[20px] h-[20px] lg:w-[26px] lg:h-[26px] group-hover:hidden"
         >
           <path
             fill="#f54e26"

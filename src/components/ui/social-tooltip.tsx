@@ -46,7 +46,7 @@ export const SocialTooltip = ({
   };
 
   return (
-    <span className="text-center text-[#d0d5ff] text-4xl w-[70vw] m-auto font-bold flex flex-wrap justify-center uppercase items-center">
+    <span className="text-center text-[#d0d5ff] text-3xl lg:text-4xl w-[70vw] font-bold flex flex-wrap justify-center uppercase items-center">
       {phrases.map((phrase, idx) => (
         <span key={idx} className="">
           {/* Static Text */}

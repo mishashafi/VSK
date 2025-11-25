@@ -82,14 +82,14 @@ export const ReviewInfiniteCards = ({
       <ul
         ref={scrollerRef}
         className={cn(
-          "flex w-max min-w-full shrink-0 flex-nowrap gap-7 py-[4rem] ",
+          "flex w-max min-w-full shrink-0 flex-nowrap gap-7 pb-10 lg:pb-0 lg:py-[4rem] ",
           start && "animate-scroll",
           pauseOnHover && "hover:[animation-play-state:paused]"
         )}
       >
         {items.map((item, idx) => (
           <li
-            className="relative w-[350px] max-w-full shrink-0 rounded-2xl border border-b-0 px-8 py-6 md:w-[450px] hover:scale-105 transition-all duration-300 hover:-rotate-2"
+            className="relative w-[210px] md:w-[350px] max-w-full shrink-0 rounded-2xl border border-b-0 px-4 py-1 md:px-8 md:py-6 lg:w-[450px] hover:scale-105 transition-all duration-300 hover:-rotate-2"
             style={{ backgroundColor: item.bgColor }}
             key={item.name}
           >
@@ -104,12 +104,12 @@ export const ReviewInfiniteCards = ({
               <span className="relative z-20 text-sm leading-[1.6] font-normal text-neutral-800  inline-block h-[120px]">
                 {item.quote}
               </span>
-              <div className="relative z-20 mt-6 flex flex-row gap-5 items-center cursor-pointer">
-                <span className="w-[90px] h-[90px] rounded-full border-red-500 border-2 ">
+              <div className="relative z-20 mt-6 flex flex-row gap-2 md:gap-5 items-center cursor-pointer">
+                <span className="w-[45px] h-[45px] md:w-[90px] md:h-[90px] rounded-full border-red-500 border-2 ">
                   {/* {item.picture} */}
                 </span>
-                <span className="flex flex-col gap-0">
-                  <span className="text-md  font-bold text-[#1c1c1c] uppercase   ">
+                <span className="flex flex-col gap-0 w-[60px] md:w-[200px]">
+                  <span className="text-md font-bold text-[#1c1c1c] uppercase   ">
                     {item.name}
                   </span>
                   <span

@@ -10,6 +10,7 @@ const phrases = [
         width={65}
         height={65}
         viewBox="0 0 256 256"
+        className="w-[50px] h-[50px] lg:w-[65px] lg:h-[65px] md"
       >
         <g fill="none">
           <rect width={256} height={256} fill="#fff" rx={60}></rect>
@@ -34,6 +35,7 @@ const phrases = [
         width={65}
         height={65}
         viewBox="0 0 256 256"
+        className="w-[50px] h-[50px] lg:w-[65px] lg:h-[65px] md"
       >
         <g fill="none">
           <rect width={256} height={256} fill="#fff" rx={60}></rect>
@@ -58,6 +60,7 @@ const phrases = [
         width={65}
         height={65}
         viewBox="0 0 256 256"
+        className="w-[50px] h-[50px] lg:w-[65px] lg:h-[65px] md"
       >
         <g fill="none">
           <rect
@@ -120,6 +123,7 @@ const phrases = [
         width={70}
         height={70}
         viewBox="0 0 24 24"
+        className="w-[50px] h-[50px] lg:w-[65px] lg:h-[65px] md"
       >
         <path
           fill="#005cff"
@@ -142,6 +146,7 @@ const phrases = [
         width="48"
         height="48"
         viewBox="0 0 48 48"
+        className="w-[30px] h-[30px] lg:w-[48px] lg:h-[48px]"
       >
         <path
           fill="#a41d52"
@@ -161,7 +166,7 @@ const phrases = [
 
 export default function SocialAccSection() {
   return (
-    <div className=" flex flex-wrap items-center justify-center mb-20 gap-10 mt-15">
+    <div className=" flex flex-wrap items-center justify-center mb-5 lg:mb-20 gap-10 mt-15">
       <SocialTooltip phrases={phrases} />
     </div>
   );

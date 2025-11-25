@@ -72,16 +72,16 @@ export const FloatingNav = ({
           duration: 0.2,
         }}
         className={cn(
-          "fixed z-10 w-full navbar bg-[#1c1c1c] flex justify-between items-center py-[0.6rem] px-[8.3rem] text-white",
+          "fixed z-10 w-full navbar bg-[#1c1c1c] flex justify-between items-center gap-4 sm:gap-10 py-[0.6rem] sm:px-[8.3rem] text-white px-[3rem]",
           className
         )}
       >
         <div className="logo">
-          <h1 className="text-[#f54e26] font-bold text-6xl cursor-pointer">
+          <h1 className="text-[#f54e26] font-bold text-2xl sm:text-4xl lg:text-5xl xl:text-6xl cursor-pointer">
             VSK
           </h1>
         </div>
-        <div className="flex gap-5 text-[#a7a9be] font-base cursor-pointer">
+        <div className="flex gap-3 sm:gap-5 text-[#a7a9be] font-base cursor-pointer">
           {navItems.map((navItem: any, idx: number) => (
             <a key={`link=${idx}`} href={navItem.link} className={cn("")}>
               <span className="block sm:hidden">{navItem.icon}</span>

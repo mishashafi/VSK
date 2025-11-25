@@ -4,11 +4,13 @@ export default function Footer() {
   return (
     <div className="bg-[#f54e26] py-18 px-28 flex flex-col">
       {/* upper part of footer  */}
-      <div className="flex flex-row items-start justify-around ">
+      <div className="flex flex-col gap-10 md:gap-0 md:flex-row items-center justify-between">
         {/* upper left part */}
-        <div className="w-[15vw] text-3xl cursor-pointer">Vishal S Krishna</div>
+        <div className="w-[60vw] md:w-[15vw] text-3xl md:text-2xl lg:text-3xl text-start font-extrabold cursor-pointer">
+          Vishal S Krishna
+        </div>
         {/*  upper middle part */}
-        <div className="w-[55vw] flex flex-row gap-15 px-15">
+        <div className="w-[60vw] md:w-[45vw] flex flex-row gap-15 md:px-15">
           <div className=" font-lg flex flex-col gap-5 text-lg">
             <div className="cursor-pointer hover:text-[#ffccde]">About</div>
             <div className="cursor-pointer hover:text-[#ffccde]">Services</div>
@@ -37,15 +39,15 @@ export default function Footer() {
           </div>
         </div>
         {/* upper right part */}
-        <div className="w-[11vw] flex flex-col gap-10">
-          <div className="group bg-black text-[#ffccde] uppercase font-bold text-md px-4 py-3 rounded-sm relative cursor-pointer">
+        <div className="w-[60vw] md:w-[11vw] flex flex-col items-start gap-10">
+          <div className="group bg-black text-[#ffccde] uppercase font-bold text-sm lg:text-md 2xl:text-lg px-2 py-1 2xl:px-4 2xl:py-3 rounded-sm relative cursor-pointer w-[140px] lg:w-[180px]">
             Get in touch
             <svg
               xmlns="http://www.w3.org/2000/svg"
               width={18}
               height={18}
               viewBox="0 0 448 512"
-              className="transform rotate-[45deg] top-3.5 left-33 absolute group-hover:hidden"
+              className="transform rotate-[45deg] top-1 lg:top-3 left-27 lg:left-35 w-[16px] h-[16px] absolute group-hover:hidden"
             >
               <path
                 fill="#ffccde"
@@ -266,7 +268,7 @@ export default function Footer() {
       </div>
       <div className="border border-[#d2421e] my-10"></div>
       {/* lower part of footer */}
-      <div className="flex flex-row justify-between">
+      <div className="flex flex-col md:flex-row justify-between gap-10">
         {/* lower left part */}
         <div className="flex flex-col gap-6">
           <div className="flex flex-row items-center gap-4">
@@ -348,7 +350,7 @@ export default function Footer() {
           </div>
         </div>
         {/* lower right part */}
-        <div className="flex flex-col gap-2 items-end">
+        <div className="flex flex-col gap-2 items-start md:items-end">
           <div className="group bg-white h-18 rounded-sm w-35 relative">
             <div className="absolute top-1 left-1 flex flex-col border-3 rounded-sm border-black w-33 h-16 p-1 ">
               <div className="flex flex-col leading-tight">
